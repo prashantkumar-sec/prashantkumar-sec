@@ -25,7 +25,7 @@ I'm building my foundation in networks and security, and using Python to automat
 | Networking | Cisco IOS, Netmiko, EVE-NG |
 | Security | Burp Suite, log analysis |
 | Web and testing | Flask, pytest |
-| Data and systems | pandas, PostgreSQL, Linux |
+| Data and systems | PostgreSQL, Linux |
 
 ## 📌 Featured repositories
 
